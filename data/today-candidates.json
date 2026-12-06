@@ -1,8 +1,8 @@
 {
-  "collected_at": "2026-12-04T06:53:03.192253+09:00",
-  "window_start": "2026-10-05T06:53:03.192253+09:00",
-  "window_end": "2026-12-04T06:53:03.192253+09:00",
-  "edition_date": "2026-12-04",
+  "collected_at": "2026-12-06T18:31:15.862942+09:00",
+  "window_start": "2026-10-07T18:31:15.862942+09:00",
+  "window_end": "2026-12-06T18:31:15.862942+09:00",
+  "edition_date": "2026-12-06",
   "sources": [
     {
       "id": "openai-news",
@@ -10,7 +10,7 @@
       "url": "https://openai.com/news/rss.xml",
       "status": "failed",
       "count": 0,
-      "checked_at": "2026-12-04T06:53:03.192253+09:00",
+      "checked_at": "2026-12-06T18:31:15.862942+09:00",
       "held_count": 0,
       "excluded_count": 0,
       "skipped_count": 0,
@@ -24,7 +24,7 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
       "status": "failed",
       "count": 0,
-      "checked_at": "2026-12-04T06:53:03.192253+09:00",
+      "checked_at": "2026-12-06T18:31:15.862942+09:00",
       "held_count": 0,
       "excluded_count": 0,
       "skipped_count": 0,
@@ -38,12 +38,12 @@
       "url": "https://github.com/openai/codex/releases",
       "status": "failed",
       "count": 0,
-      "checked_at": "2026-12-06T11:20:26.571108+09:00",
+      "checked_at": "2026-12-06T18:31:15.862942+09:00",
       "held_count": 0,
       "excluded_count": 0,
       "skipped_count": 0,
       "coverage_limited": false,
-      "error": "응답 크기가 최대 허용치(12MB)를 초과했습니다: https://api.github.com/repos/openai/codex/releases?per_page=30&page=5",
+      "error": "Retry-After 대기시간 초과 (86400.0초)",
       "last_success_at": "2026-10-19T23:22:48.475365+09:00"
     },
     {
@@ -52,7 +52,7 @@
       "url": "https://github.com/anthropics/claude-code/releases",
       "status": "failed",
       "count": 0,
-      "checked_at": "2026-12-06T11:20:26.571108+09:00",
+      "checked_at": "2026-12-06T18:31:15.862942+09:00",
       "held_count": 0,
       "excluded_count": 0,
       "skipped_count": 0,
@@ -66,7 +66,7 @@
       "url": "https://github.com/google-gemini/gemini-cli/releases",
       "status": "failed",
       "count": 0,
-      "checked_at": "2026-12-06T11:20:26.571108+09:00",
+      "checked_at": "2026-12-06T18:31:15.862942+09:00",
       "held_count": 0,
       "excluded_count": 0,
       "skipped_count": 0,
@@ -80,7 +80,7 @@
       "url": "https://docs.x.ai/developers/release-notes",
       "status": "failed",
       "count": 0,
-      "checked_at": "2026-12-06T11:20:26.571108+09:00",
+      "checked_at": "2026-12-06T18:31:15.862942+09:00",
       "held_count": 0,
       "excluded_count": 0,
       "skipped_count": 0,
@@ -94,7 +94,7 @@
       "url": "https://www.anthropic.com/news",
       "status": "failed",
       "count": 0,
-      "checked_at": "2026-12-04T06:53:03.192253+09:00",
+      "checked_at": "2026-12-06T18:31:15.862942+09:00",
       "held_count": 0,
       "excluded_count": 0,
       "skipped_count": 0,
@@ -108,7 +108,7 @@
       "url": "https://x.ai/news",
       "status": "failed",
       "count": 0,
-      "checked_at": "2026-12-04T06:53:03.192253+09:00",
+      "checked_at": "2026-12-06T18:31:15.862942+09:00",
       "held_count": 0,
       "excluded_count": 0,
       "skipped_count": 0,
@@ -121,130 +121,130 @@
       "name": "Hacker News",
       "url": "https://hacker-news.firebaseio.com/v0/newstories.json",
       "status": "ok",
-      "count": 4,
-      "checked_at": "2026-12-04T06:56:00.858581+09:00",
+      "count": 8,
+      "checked_at": "2026-12-06T18:34:05.444181+09:00",
       "held_count": 0,
-      "excluded_count": 36,
+      "excluded_count": 30,
       "skipped_count": 0,
       "coverage_limited": false,
-      "last_success_at": "2026-12-04T06:56:00.858581+09:00"
+      "last_success_at": "2026-12-06T18:34:05.444181+09:00"
     },
     {
       "id": "huggingface-blog",
       "name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog/feed.xml",
       "status": "ok",
-      "count": 5,
-      "checked_at": "2026-12-04T06:56:00.858581+09:00",
+      "count": 2,
+      "checked_at": "2026-12-06T18:34:05.444181+09:00",
       "held_count": 0,
-      "excluded_count": 25,
+      "excluded_count": 28,
       "skipped_count": 0,
       "coverage_limited": false,
-      "last_success_at": "2026-12-04T06:56:00.858581+09:00"
+      "last_success_at": "2026-12-06T18:34:05.444181+09:00"
     },
     {
       "id": "wired-ai",
       "name": "WIRED",
       "url": "https://www.wired.com/feed/tag/ai/latest/rss",
       "status": "ok",
-      "count": 10,
-      "checked_at": "2026-12-04T06:56:00.858581+09:00",
+      "count": 4,
+      "checked_at": "2026-12-06T18:34:05.444181+09:00",
       "held_count": 0,
-      "excluded_count": 0,
+      "excluded_count": 6,
       "skipped_count": 0,
       "coverage_limited": false,
-      "last_success_at": "2026-12-04T06:56:00.858581+09:00"
+      "last_success_at": "2026-12-06T18:34:05.444181+09:00"
     },
     {
       "id": "the-verge-ai",
       "name": "The Verge",
       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "status": "ok",
-      "count": 10,
-      "checked_at": "2026-12-04T06:56:00.858581+09:00",
+      "count": 8,
+      "checked_at": "2026-12-06T18:34:05.444181+09:00",
       "held_count": 0,
-      "excluded_count": 0,
+      "excluded_count": 2,
       "skipped_count": 0,
       "coverage_limited": false,
-      "last_success_at": "2026-12-04T06:56:00.858581+09:00"
+      "last_success_at": "2026-12-06T18:34:05.444181+09:00"
     },
     {
       "id": "techcrunch-ai",
       "name": "TechCrunch",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "status": "ok",
-      "count": 20,
-      "checked_at": "2026-12-04T06:56:00.858581+09:00",
+      "count": 12,
+      "checked_at": "2026-12-06T18:34:05.444181+09:00",
       "held_count": 0,
-      "excluded_count": 0,
+      "excluded_count": 8,
       "skipped_count": 0,
       "coverage_limited": false,
-      "last_success_at": "2026-12-04T06:56:00.858581+09:00"
+      "last_success_at": "2026-12-06T18:34:05.444181+09:00"
     },
     {
       "id": "ars-technica",
       "name": "Ars Technica",
       "url": "https://feeds.arstechnica.com/arstechnica/technology-lab",
       "status": "ok",
-      "count": 1,
-      "checked_at": "2026-12-04T06:56:00.858581+09:00",
+      "count": 0,
+      "checked_at": "2026-12-06T18:34:05.444181+09:00",
       "held_count": 0,
-      "excluded_count": 19,
+      "excluded_count": 20,
       "skipped_count": 0,
       "coverage_limited": false,
-      "last_success_at": "2026-12-04T06:56:00.858581+09:00"
+      "last_success_at": "2026-12-06T18:34:05.444181+09:00"
     },
     {
       "id": "product-hunt",
       "name": "Product Hunt",
       "url": "https://www.producthunt.com/feed",
       "status": "ok",
-      "count": 11,
-      "checked_at": "2026-12-04T06:56:00.858581+09:00",
+      "count": 2,
+      "checked_at": "2026-12-06T18:34:05.444181+09:00",
       "held_count": 0,
-      "excluded_count": 19,
+      "excluded_count": 28,
       "skipped_count": 0,
       "coverage_limited": false,
-      "last_success_at": "2026-12-04T06:56:00.858581+09:00"
+      "last_success_at": "2026-12-06T18:34:05.444181+09:00"
     },
     {
       "id": "the-new-stack-ai",
       "name": "The New Stack",
       "url": "https://thenewstack.io/category/ai/feed/",
       "status": "ok",
-      "count": 13,
-      "checked_at": "2026-12-04T06:56:00.858581+09:00",
+      "count": 3,
+      "checked_at": "2026-12-06T18:34:05.444181+09:00",
       "held_count": 0,
-      "excluded_count": 13,
+      "excluded_count": 23,
       "skipped_count": 0,
       "coverage_limited": false,
-      "last_success_at": "2026-12-04T06:56:00.858581+09:00"
+      "last_success_at": "2026-12-06T18:34:05.444181+09:00"
     },
     {
       "id": "the-rundown-ai",
       "name": "The Rundown AI",
       "url": "https://www.therundown.ai/feed",
       "status": "ok",
-      "count": 4,
-      "checked_at": "2026-12-04T06:56:00.858581+09:00",
+      "count": 2,
+      "checked_at": "2026-12-06T18:34:05.444181+09:00",
       "held_count": 0,
-      "excluded_count": 16,
+      "excluded_count": 18,
       "skipped_count": 0,
       "coverage_limited": false,
-      "last_success_at": "2026-12-04T06:56:00.858581+09:00"
+      "last_success_at": "2026-12-06T18:34:05.444181+09:00"
     },
     {
       "id": "infoq-ai",
       "name": "InfoQ",
       "url": "https://feed.infoq.com/ai-ml-data-eng/",
       "status": "ok",
-      "count": 9,
-      "checked_at": "2026-12-04T06:56:00.858581+09:00",
+      "count": 3,
+      "checked_at": "2026-12-06T18:34:05.444181+09:00",
       "held_count": 0,
-      "excluded_count": 6,
+      "excluded_count": 12,
       "skipped_count": 0,
       "coverage_limited": false,
-      "last_success_at": "2026-12-04T06:56:00.858581+09:00"
+      "last_success_at": "2026-12-06T18:34:05.444181+09:00"
     },
     {
       "id": "medium-ai",
@@ -252,12 +252,12 @@
       "url": "https://medium.com/feed/tag/artificial-intelligence",
       "status": "ok",
       "count": 5,
-      "checked_at": "2026-12-04T06:56:00.858581+09:00",
+      "checked_at": "2026-12-06T18:34:05.444181+09:00",
       "held_count": 0,
       "excluded_count": 0,
       "skipped_count": 0,
       "coverage_limited": false,
-      "last_success_at": "2026-12-04T06:56:00.858581+09:00"
+      "last_success_at": "2026-12-06T18:34:05.444181+09:00"
     },
     {
       "id": "venturebeat-ai",
@@ -265,7 +265,7 @@
       "url": "https://venturebeat.com/category/ai/feed/",
       "status": "failed",
       "count": 0,
-      "checked_at": "2026-12-04T06:56:00.858581+09:00",
+      "checked_at": "2026-12-06T18:34:05.444181+09:00",
       "held_count": 0,
       "excluded_count": 0,
       "skipped_count": 0,
@@ -321,7 +321,7 @@
       "url": "https://claude.dev/",
       "status": "failed",
       "count": 0,
-      "checked_at": "2026-12-04T06:53:03.192253+09:00",
+      "checked_at": "2026-12-06T18:31:15.862942+09:00",
       "held_count": 0,
       "excluded_count": 0,
       "skipped_count": 0,
@@ -333,8 +333,8 @@
   "new_count": 0,
   "archive_count": 758,
   "candidates": [],
-  "hourly_collected_at": "2026-12-04T06:56:00.858581+09:00",
-  "hourly_window_start": "2026-12-01T18:56:00.858581+09:00",
+  "hourly_collected_at": "2026-12-06T18:34:05.444181+09:00",
+  "hourly_window_start": "2026-12-04T06:34:05.444181+09:00",
   "events": [
     {
       "id": "48511b3005ddcc6a",
@@ -393,1715 +393,33 @@
           "summary": "",
           "published_at": "2026-12-03T21:34:54+00:00",
           "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 0,
-      "status": "candidate",
-      "reason": "커뮤니티·소셜 신호만 있음"
-    },
-    {
-      "id": "c91f9e8d8f8dee62",
-      "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates over AI Concerns",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
+        },
         {
           "source_id": "hacker-news",
           "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50752535",
-          "target_url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
+          "url": "https://news.ycombinator.com/item?id=50782041",
+          "target_url": "https://www.5year.art/wall",
           "independent": false,
-          "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates over AI Concerns",
+          "title": "Show HN: I have $200 Claude API credits",
           "summary": "",
-          "published_at": "2026-12-03T21:11:36+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 0,
-      "status": "candidate",
-      "reason": "커뮤니티·소셜 신호만 있음"
-    },
-    {
-      "id": "c86dc9c84cf7f490",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "huggingface-blog",
-          "name": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/allenai/molmo3",
-          "target_url": "https://huggingface.co/blog/allenai/molmo3",
-          "independent": false,
-          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-          "summary": "",
-          "published_at": "2026-12-03T15:55:32+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 0,
-      "status": "candidate",
-      "reason": "커뮤니티·소셜 신호만 있음"
-    },
-    {
-      "id": "cbe7fe7c43bf2c42",
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "huggingface-blog",
-          "name": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-          "target_url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-          "independent": false,
-          "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-          "summary": "",
-          "published_at": "2026-12-03T05:01:31+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 0,
-      "status": "candidate",
-      "reason": "커뮤니티·소셜 신호만 있음"
-    },
-    {
-      "id": "8d911eb36001a8ea",
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "huggingface-blog",
-          "name": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-          "target_url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-          "independent": false,
-          "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-          "summary": "",
-          "published_at": "2026-12-02T15:06:47+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 0,
-      "status": "candidate",
-      "reason": "커뮤니티·소셜 신호만 있음"
-    },
-    {
-      "id": "8fe571ad384ef01f",
-      "title": "Voice Code Bench joins the Open ASR Leaderboard",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "huggingface-blog",
-          "name": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/voice-code-bench",
-          "target_url": "https://huggingface.co/blog/voice-code-bench",
-          "independent": false,
-          "title": "Voice Code Bench joins the Open ASR Leaderboard",
-          "summary": "",
-          "published_at": "2026-12-02T00:00:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 0,
-      "status": "candidate",
-      "reason": "커뮤니티·소셜 신호만 있음"
-    },
-    {
-      "id": "167cc122864d48b1",
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "huggingface-blog",
-          "name": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-          "target_url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-          "independent": false,
-          "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-          "summary": "",
-          "published_at": "2026-12-01T15:50:26+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 0,
-      "status": "candidate",
-      "reason": "커뮤니티·소셜 신호만 있음"
-    },
-    {
-      "id": "41b00d107e392bcd",
-      "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "wired-ai",
-          "name": "WIRED",
-          "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt",
-          "target_url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt",
-          "independent": true,
-          "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
-          "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
-          "published_at": "2026-12-03T14:00:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "1dbfbf127a42ddae",
-      "title": "The Jensen Huang Scandal Has Only Gotten Worse",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "wired-ai",
-          "name": "WIRED",
-          "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return",
-          "target_url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return",
-          "independent": true,
-          "title": "The Jensen Huang Scandal Has Only Gotten Worse",
-          "summary": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
-          "published_at": "2026-12-03T10:00:00+00:00",
+          "published_at": "2026-12-06T08:28:11+00:00",
           "date_precision": "time"
         },
         {
-          "source_id": "techcrunch-ai",
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline",
-          "target_url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline",
-          "independent": true,
-          "title": "The unfolding Jensen Huang scandal: a timeline",
-          "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-          "published_at": "2026-12-01T23:45:58+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 2,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "d0ed7c409bfe9a6e",
-      "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "wired-ai",
-          "name": "WIRED",
-          "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions",
-          "target_url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions",
-          "independent": true,
-          "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
-          "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
-          "published_at": "2026-12-03T00:00:00+00:00",
-          "date_precision": "time"
-        },
-        {
-          "source_id": "the-verge-ai",
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-          "target_url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-          "independent": true,
-          "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-          "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to […]",
-          "published_at": "2026-12-03T20:22:46+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 2,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "968eab701c910194",
-      "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "wired-ai",
-          "name": "WIRED",
-          "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now",
-          "target_url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now",
-          "independent": true,
-          "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
-          "summary": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models",
-          "published_at": "2026-12-02T19:38:13+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "2f223ff473310c68",
-      "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "wired-ai",
-          "name": "WIRED",
-          "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working",
-          "target_url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working",
-          "independent": true,
-          "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
-          "summary": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.",
-          "published_at": "2026-12-02T16:53:30+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "8517099679cf2d1c",
-      "title": "AI Has So Many Problems. Local AI Might Solve Them All",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "wired-ai",
-          "name": "WIRED",
-          "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all",
-          "target_url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all",
-          "independent": true,
-          "title": "AI Has So Many Problems. Local AI Might Solve Them All",
-          "summary": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control.",
-          "published_at": "2026-12-02T11:00:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "5de8fbde8b6da086",
-      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "wired-ai",
-          "name": "WIRED",
-          "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race",
-          "target_url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race",
-          "independent": true,
-          "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
-          "summary": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
-          "published_at": "2026-12-01T20:42:45+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "4b5de2f99be8a10b",
-      "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "wired-ai",
-          "name": "WIRED",
-          "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date",
-          "target_url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date",
-          "independent": true,
-          "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
-          "summary": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
-          "published_at": "2026-12-01T17:35:16+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "1057f7b108061517",
-      "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "wired-ai",
-          "name": "WIRED",
-          "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai",
-          "target_url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai",
-          "independent": true,
-          "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
-          "summary": "Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed.",
-          "published_at": "2026-12-01T16:08:37+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "64b7fe58d76266f6",
-      "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "wired-ai",
-          "name": "WIRED",
-          "url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai",
-          "target_url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai",
-          "independent": true,
-          "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
-          "summary": "YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history. They also tried to not make it feel creepy.",
-          "published_at": "2026-12-01T14:00:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "e80007847ac4e2bd",
-      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "the-verge-ai",
-          "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-          "target_url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-          "independent": true,
-          "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-          "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer […]",
-          "published_at": "2026-12-03T18:00:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "cc81c93ee0e11daa",
-      "title": "My AI shopping agent failed me on Black Friday",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "the-verge-ai",
-          "name": "The Verge",
-          "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-          "target_url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-          "independent": true,
-          "title": "My AI shopping agent failed me on Black Friday",
-          "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autonomously complete purchases once a human user approves […]",
-          "published_at": "2026-12-03T17:42:52+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "d44ee207c5415fbe",
-      "title": "LinkedIn still has a ton of AI posts",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "the-verge-ai",
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-          "target_url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-          "independent": true,
-          "title": "LinkedIn still has a ton of AI posts",
-          "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibility of AI slop posts, comments, and responses on […]",
-          "published_at": "2026-12-03T17:30:05+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "4f25c40a108b53be",
-      "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "the-verge-ai",
-          "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-          "target_url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-          "independent": true,
-          "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-          "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and the US PIRG Education Fund reports that Amazon is […]",
-          "published_at": "2026-12-03T16:24:27+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "ba70fe8a3d568fa4",
-      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "the-verge-ai",
-          "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-          "target_url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-          "independent": true,
-          "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-          "summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell to around $52,000, the lowest since September 2024, as reported earlier by Reuters and CoinDesk. The joint […]",
-          "published_at": "2026-12-03T15:16:24+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "7753810c8e083fb3",
-      "title": "The head of Zocdoc is preparing for a world without websites",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "the-verge-ai",
-          "name": "The Verge",
-          "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-          "target_url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-          "independent": true,
-          "title": "The head of Zocdoc is preparing for a world without websites",
-          "summary": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics. I’ve referenced that conversation a […]",
-          "published_at": "2026-12-03T15:00:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "dc589743ac394968",
-      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "the-verge-ai",
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-          "target_url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-          "independent": true,
-          "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-          "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from […]",
-          "published_at": "2026-12-03T10:28:30+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "d7a4a1e1febff055",
-      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "the-verge-ai",
-          "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-          "target_url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-          "independent": true,
-          "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-          "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]",
-          "published_at": "2026-12-02T19:01:43+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "8f76750868ed567a",
-      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "the-verge-ai",
-          "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-          "target_url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-          "independent": true,
-          "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-          "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule […]",
-          "published_at": "2026-12-02T16:00:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "954a5cab6888cd47",
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "techcrunch-ai",
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet",
-          "target_url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet",
-          "independent": true,
-          "title": "The most important indicator in AI hasn’t turned red yet",
-          "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-          "published_at": "2026-12-03T19:59:55+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "29eed7593d93fa84",
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "techcrunch-ai",
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
-          "target_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
-          "independent": true,
-          "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-          "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-          "published_at": "2026-12-03T19:52:11+00:00",
-          "date_precision": "time"
-        },
-        {
-          "source_id": "techcrunch-ai",
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes",
-          "target_url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes",
-          "independent": true,
-          "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-          "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
-          "published_at": "2026-12-02T16:55:23+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "991d19fe20c17a43",
-      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "techcrunch-ai",
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says",
-          "target_url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says",
-          "independent": true,
-          "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-          "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-          "published_at": "2026-12-03T17:36:34+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "47c21b4c33ee9ca7",
-      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "techcrunch-ai",
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
-          "target_url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
-          "independent": true,
-          "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-          "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
-          "published_at": "2026-12-03T16:40:08+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "c16eeda0ca66cec8",
-      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "techcrunch-ai",
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup",
-          "target_url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup",
-          "independent": true,
-          "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-          "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-          "published_at": "2026-12-03T16:27:49+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "b40d859905b8dd26",
-      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "techcrunch-ai",
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties",
-          "target_url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties",
-          "independent": true,
-          "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-          "summary": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
-          "published_at": "2026-12-03T15:48:02+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "27c75adeb8cb3002",
-      "title": "Dew’s new web browser is an Arc alternative with AI agents",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "techcrunch-ai",
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents",
-          "target_url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents",
-          "independent": true,
-          "title": "Dew’s new web browser is an Arc alternative with AI agents",
-          "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
-          "published_at": "2026-12-03T15:17:42+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "368912ce04ef6d83",
-      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "techcrunch-ai",
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress",
-          "target_url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress",
-          "independent": true,
-          "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-          "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
-          "published_at": "2026-12-03T14:20:33+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "60a845487ad36ce4",
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "techcrunch-ai",
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
-          "target_url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
-          "independent": true,
-          "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-          "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-          "published_at": "2026-12-03T02:10:36+00:00",
-          "date_precision": "time"
-        },
-        {
-          "source_id": "the-new-stack-ai",
-          "name": "The New Stack",
-          "url": "https://thenewstack.io/spacex-cursor-grok-build",
-          "target_url": "https://thenewstack.io/spacex-cursor-grok-build",
-          "independent": true,
-          "title": "SpaceX folds Cursor into Grok Build, touting speed and model choice. Where OpenAI fits remains unclear.",
-          "summary": "Cursor, one of the most prominent players in AI coding, is no more — in name, at least. After mounting The post SpaceX folds Cursor into Grok Build, touting speed and model choice. Where OpenAI fits remains unclear. appeared first on The New Stack .",
-          "published_at": "2026-12-01T20:32:47+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 2,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "200523ad9b3342c1",
-      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "techcrunch-ai",
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity",
-          "target_url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity",
-          "independent": true,
-          "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-          "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-          "published_at": "2026-12-02T20:46:53+00:00",
-          "date_precision": "time"
-        },
-        {
-          "source_id": "the-rundown-ai",
-          "name": "The Rundown AI",
-          "url": "https://www.therundown.ai/articles/bernie-sanders-declares-ai-a-national-emergency",
-          "target_url": "https://www.therundown.ai/articles/bernie-sanders-declares-ai-a-national-emergency",
-          "independent": true,
-          "title": "Bernie Sanders declares AI a 'national emergency'",
-          "summary": "PLUS: Build a hiring kit with AI",
-          "published_at": "2026-12-03T10:00:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 2,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "d93486b9c6974125",
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "techcrunch-ai",
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
-          "target_url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
-          "independent": true,
-          "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-          "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-          "published_at": "2026-12-02T19:29:16+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "fe060be6bd696d06",
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "techcrunch-ai",
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat",
-          "target_url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat",
-          "independent": true,
-          "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-          "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-          "published_at": "2026-12-02T17:02:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "2a708e0db308f5be",
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "techcrunch-ai",
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content",
-          "target_url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content",
-          "independent": true,
-          "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-          "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
-          "published_at": "2026-12-02T16:00:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "d0f803352d4b5c46",
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "techcrunch-ai",
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
-          "target_url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
-          "independent": true,
-          "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-          "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
-          "published_at": "2026-12-02T14:35:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "9c24255ea816555a",
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "techcrunch-ai",
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
-          "target_url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
-          "independent": true,
-          "title": "AWS is making Anthropic Claude available on-premises for the first time",
-          "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
-          "published_at": "2026-12-02T14:00:00+00:00",
-          "date_precision": "time"
-        },
-        {
-          "source_id": "the-new-stack-ai",
-          "name": "The New Stack",
-          "url": "https://thenewstack.io/claude-aws-on-prem",
-          "target_url": "https://thenewstack.io/claude-aws-on-prem",
-          "independent": true,
-          "title": "Anthropic’s Claude goes on-prem for the first time, locked in an AWS cage",
-          "summary": "At AWS re:Invent on Wednesday, AWS and Anthropic announced that enterprises and governments can now run Anthropic’s Claude models inside The post Anthropic’s Claude goes on-prem for the first time, locked in an AWS cage appeared first on The New Stack .",
-          "published_at": "2026-12-02T14:00:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 2,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "8d3ef52e32eb442e",
-      "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "techcrunch-ai",
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture",
-          "target_url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture",
-          "independent": true,
-          "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-          "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
-          "published_at": "2026-12-02T13:01:50+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "8b77985ddf4ea08e",
-      "title": "Motional goes driverless in Las Vegas",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "techcrunch-ai",
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas",
-          "target_url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas",
-          "independent": true,
-          "title": "Motional goes driverless in Las Vegas",
-          "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
-          "published_at": "2026-12-02T13:00:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "37d9db18320a2c0f",
-      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "techcrunch-ai",
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents",
-          "target_url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents",
-          "independent": true,
-          "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-          "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
-          "published_at": "2026-12-02T13:00:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "6ee8995c8d951989",
-      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "ars-technica",
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means",
-          "target_url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means",
-          "independent": true,
-          "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-          "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
-          "published_at": "2026-12-01T19:17:08+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "a615354f72db0fe8",
-      "title": "VoxFusion Command Mode",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "product-hunt",
-          "name": "Product Hunt",
-          "url": "https://www.producthunt.com/products/voxfusion",
-          "target_url": "https://www.producthunt.com/products/voxfusion",
+          "source_id": "hacker-news",
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50782255",
+          "target_url": "https://github.com/ibrahim-bayer/claude-code-token-optimization-by-tool-call",
           "independent": false,
-          "title": "VoxFusion Command Mode",
-          "summary": "Voice commands in any app using your local AI CLIs Discussion | Link",
-          "published_at": "2026-12-02T16:22:38+00:00",
+          "title": "Show HN: Run-tool, keeps shell output out of Claude Code context",
+          "summary": "",
+          "published_at": "2026-12-06T09:04:08+00:00",
           "date_precision": "time"
         }
       ],
       "independent_source_count": 0,
       "status": "candidate",
       "reason": "커뮤니티·소셜 신호만 있음"
-    },
-    {
-      "id": "00d9c588af8bb4db",
-      "title": "Backdrop",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "product-hunt",
-          "name": "Product Hunt",
-          "url": "https://www.producthunt.com/products/backdrop",
-          "target_url": "https://www.producthunt.com/products/backdrop",
-          "independent": false,
-          "title": "Backdrop",
-          "summary": "Create AI coworkers for any workflow Discussion | Link",
-          "published_at": "2026-12-02T02:01:16+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 0,
-      "status": "candidate",
-      "reason": "커뮤니티·소셜 신호만 있음"
-    },
-    {
-      "id": "5d883063e26f4c45",
-      "title": "Waku Agent",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "product-hunt",
-          "name": "Product Hunt",
-          "url": "https://www.producthunt.com/products/waku-one",
-          "target_url": "https://www.producthunt.com/products/waku-one",
-          "independent": false,
-          "title": "Waku Agent",
-          "summary": "Say it once on your phone, and every AI agent remembers Discussion | Link",
-          "published_at": "2026-12-02T20:23:15+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 0,
-      "status": "candidate",
-      "reason": "커뮤니티·소셜 신호만 있음"
-    },
-    {
-      "id": "d1102d0845e85611",
-      "title": "Dark Studio",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "product-hunt",
-          "name": "Product Hunt",
-          "url": "https://www.producthunt.com/products/dark-studio",
-          "target_url": "https://www.producthunt.com/products/dark-studio",
-          "independent": false,
-          "title": "Dark Studio",
-          "summary": "Turns AI agents into skilled video editors Discussion | Link",
-          "published_at": "2026-12-02T16:13:38+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 0,
-      "status": "candidate",
-      "reason": "커뮤니티·소셜 신호만 있음"
-    },
-    {
-      "id": "bd39e85492f319ef",
-      "title": "Chui: AI Meeting Notes",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "product-hunt",
-          "name": "Product Hunt",
-          "url": "https://www.producthunt.com/products/chui-ai-meeting-notes",
-          "target_url": "https://www.producthunt.com/products/chui-ai-meeting-notes",
-          "independent": false,
-          "title": "Chui: AI Meeting Notes",
-          "summary": "Meeting notes, plus scripts, live help and a voice keyboard Discussion | Link",
-          "published_at": "2026-12-02T19:32:49+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 0,
-      "status": "candidate",
-      "reason": "커뮤니티·소셜 신호만 있음"
-    },
-    {
-      "id": "1b6252b672c497e6",
-      "title": "Aera",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "product-hunt",
-          "name": "Product Hunt",
-          "url": "https://www.producthunt.com/products/aera-browser",
-          "target_url": "https://www.producthunt.com/products/aera-browser",
-          "independent": false,
-          "title": "Aera",
-          "summary": "A team of agents, built for you, that get real work done Discussion | Link",
-          "published_at": "2026-12-03T03:48:26+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 0,
-      "status": "candidate",
-      "reason": "커뮤니티·소셜 신호만 있음"
-    },
-    {
-      "id": "77aa76cee961f8ba",
-      "title": "siliXon",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "product-hunt",
-          "name": "Product Hunt",
-          "url": "https://www.producthunt.com/products/silixon",
-          "target_url": "https://www.producthunt.com/products/silixon",
-          "independent": false,
-          "title": "siliXon",
-          "summary": "Design and order circuit boards from ChatGPT or Claude Discussion | Link",
-          "published_at": "2026-12-02T15:54:39+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 0,
-      "status": "candidate",
-      "reason": "커뮤니티·소셜 신호만 있음"
-    },
-    {
-      "id": "33916f2d41206686",
-      "title": "Eevi",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "product-hunt",
-          "name": "Product Hunt",
-          "url": "https://www.producthunt.com/products/eevi",
-          "target_url": "https://www.producthunt.com/products/eevi",
-          "independent": false,
-          "title": "Eevi",
-          "summary": "An AI language tutor you talk with, now with Apple CarPlay Discussion | Link",
-          "published_at": "2026-12-01T16:01:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 0,
-      "status": "candidate",
-      "reason": "커뮤니티·소셜 신호만 있음"
-    },
-    {
-      "id": "7b13b72b92963129",
-      "title": "CreateOS Sandbox OSS",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "product-hunt",
-          "name": "Product Hunt",
-          "url": "https://www.producthunt.com/products/createos",
-          "target_url": "https://www.producthunt.com/products/createos",
-          "independent": false,
-          "title": "CreateOS Sandbox OSS",
-          "summary": "Open-source sandboxes for AI agents. Fast and secure. Discussion | Link",
-          "published_at": "2026-12-01T15:12:25+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 0,
-      "status": "candidate",
-      "reason": "커뮤니티·소셜 신호만 있음"
-    },
-    {
-      "id": "d616b3e5b1294894",
-      "title": "Orbit",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "product-hunt",
-          "name": "Product Hunt",
-          "url": "https://www.producthunt.com/products/orbit-413",
-          "target_url": "https://www.producthunt.com/products/orbit-413",
-          "independent": false,
-          "title": "Orbit",
-          "summary": "A cloud drive that streams files, for you and your AI agents Discussion | Link",
-          "published_at": "2026-12-02T08:12:25+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 0,
-      "status": "candidate",
-      "reason": "커뮤니티·소셜 신호만 있음"
-    },
-    {
-      "id": "01919f0f31ecb2da",
-      "title": "Grok Build",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "product-hunt",
-          "name": "Product Hunt",
-          "url": "https://www.producthunt.com/products/grok-build",
-          "target_url": "https://www.producthunt.com/products/grok-build",
-          "independent": false,
-          "title": "Grok Build",
-          "summary": "Cursor is now Grok Build, rewritten from scratch Discussion | Link",
-          "published_at": "2026-12-02T04:19:42+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 0,
-      "status": "candidate",
-      "reason": "커뮤니티·소셜 신호만 있음"
-    },
-    {
-      "id": "79f290939d884d98",
-      "title": "“I love boring software.” An Amazon EKS veteran makes the case for Kubernetes",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "the-new-stack-ai",
-          "name": "The New Stack",
-          "url": "https://thenewstack.io/eks-kubernetes-ai-agents",
-          "target_url": "https://thenewstack.io/eks-kubernetes-ai-agents",
-          "independent": true,
-          "title": "“I love boring software.” An Amazon EKS veteran makes the case for Kubernetes",
-          "summary": "Jesse Butler has been to about 10 KubeCons, by his count. He still likes seeing how many hands go up The post “I love boring software.” An Amazon EKS veteran makes the case for Kubernetes appeared first on The New Stack .",
-          "published_at": "2026-12-03T17:54:51+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "9cf05042ddf293cf",
-      "title": "Amazon Ergo vs. Claude Opus 5.5: Similar scores, but far from perfect",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "the-new-stack-ai",
-          "name": "The New Stack",
-          "url": "https://thenewstack.io/amazon-ergo-vs-claude-opus-5-5",
-          "target_url": "https://thenewstack.io/amazon-ergo-vs-claude-opus-5-5",
-          "independent": true,
-          "title": "Amazon Ergo vs. Claude Opus 5.5: Similar scores, but far from perfect",
-          "summary": "AWS launched Ergo on Tuesday at its annual re:Invent conference. An AI model that AWS is pitching for coding work, The post Amazon Ergo vs. Claude Opus 5.5: Similar scores, but far from perfect appeared first on The New Stack .",
-          "published_at": "2026-12-03T14:00:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "c0de7e971bc903ab",
-      "title": "“This is a nothingburger”: OpenAI and SpaceX end 3-month standoff, but Grok Build subscribers will pay extra for GPT models",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "the-new-stack-ai",
-          "name": "The New Stack",
-          "url": "https://thenewstack.io/openai-spacex-grok-build",
-          "target_url": "https://thenewstack.io/openai-spacex-grok-build",
-          "independent": true,
-          "title": "“This is a nothingburger”: OpenAI and SpaceX end 3-month standoff, but Grok Build subscribers will pay extra for GPT models",
-          "summary": "More than three months after OpenAI declared that it would withdraw direct access to its models from Cursor following the The post “This is a nothingburger”: OpenAI and SpaceX end 3-month standoff, but Grok Build subscribers will pay extra for GPT models appeared first on The New Stack .",
-          "published_at": "2026-12-03T10:05:14+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "124ade0655300924",
-      "title": "The CNCF’s Tech Radar report explores why a boring tool can be a developer’s first recommendation",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "the-new-stack-ai",
-          "name": "The New Stack",
-          "url": "https://thenewstack.io/cncf-tech-radar-2026",
-          "target_url": "https://thenewstack.io/cncf-tech-radar-2026",
-          "independent": true,
-          "title": "The CNCF’s Tech Radar report explores why a boring tool can be a developer’s first recommendation",
-          "summary": "A tool can be thoroughly unexciting and still be the first thing a developer recommends. Liam Bollmann-Dodd of SlashData hears The post The CNCF’s Tech Radar report explores why a boring tool can be a developer’s first recommendation appeared first on The New Stack .",
-          "published_at": "2026-12-02T18:57:05+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "53416d08be074897",
-      "title": "Cloudflare’s open source shopping spree has netted Astro, VoidZero, and Deno. Now it’s going for secrets management.",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "the-new-stack-ai",
-          "name": "The New Stack",
-          "url": "https://thenewstack.io/cloudflare-acquires-varlock-secrets",
-          "target_url": "https://thenewstack.io/cloudflare-acquires-varlock-secrets",
-          "independent": true,
-          "title": "Cloudflare’s open source shopping spree has netted Astro, VoidZero, and Deno. Now it’s going for secrets management.",
-          "summary": "Cloudflare’s collection of open source developer tools is getting bigger, with news that it has snapped up the team behind The post Cloudflare’s open source shopping spree has netted Astro, VoidZero, and Deno. Now it’s going for secrets management. appeared first on The New Stack .",
-          "published_at": "2026-12-02T17:51:20+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "b8cf2a75344bb941",
-      "title": "What EDB and Altinity want to make boring about AI databases",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "the-new-stack-ai",
-          "name": "The New Stack",
-          "url": "https://thenewstack.io/edb-altinity-postgres-clickhouse-kubecon",
-          "target_url": "https://thenewstack.io/edb-altinity-postgres-clickhouse-kubecon",
-          "independent": true,
-          "title": "What EDB and Altinity want to make boring about AI databases",
-          "summary": "An AI agent can help a developer build a dashboard in an afternoon. The database behind it still has to The post What EDB and Altinity want to make boring about AI databases appeared first on The New Stack .",
-          "published_at": "2026-12-02T17:25:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "498c9d0b5c8e645a",
-      "title": "“There is no scalable way to find them all”: AWS Continuum wants to illuminate agent security blind spots",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "the-new-stack-ai",
-          "name": "The New Stack",
-          "url": "https://thenewstack.io/aws-continuum-agent-security-blindspots",
-          "target_url": "https://thenewstack.io/aws-continuum-agent-security-blindspots",
-          "independent": true,
-          "title": "“There is no scalable way to find them all”: AWS Continuum wants to illuminate agent security blind spots",
-          "summary": "In mathematics, a continuum is a theory or model that defines and guarantees a gradual transition from one condition to The post “There is no scalable way to find them all”: AWS Continuum wants to illuminate agent security blind spots appeared first on The New Stack .",
-          "published_at": "2026-12-01T21:27:12+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "042320aecc1c565b",
-      "title": "AWS launches Ergo, a 1.1T open-weights model built to take on Kimi and DeepSeek",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "the-new-stack-ai",
-          "name": "The New Stack",
-          "url": "https://thenewstack.io/aws-ergo-model",
-          "target_url": "https://thenewstack.io/aws-ergo-model",
-          "independent": true,
-          "title": "AWS launches Ergo, a 1.1T open-weights model built to take on Kimi and DeepSeek",
-          "summary": "At its annual re:Invent conference on Tuesday, AWS launched Ergo, a new 1.1-trillion-parameter frontier-level open-weights model that, at least in The post AWS launches Ergo, a 1.1T open-weights model built to take on Kimi and DeepSeek appeared first on The New Stack .",
-          "published_at": "2026-12-01T17:45:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "845369263897eddc",
-      "title": "AWS Greenlight proves what your AI agents can’t do",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "the-new-stack-ai",
-          "name": "The New Stack",
-          "url": "https://thenewstack.io/aws-greenlight-automated-reasoning",
-          "target_url": "https://thenewstack.io/aws-greenlight-automated-reasoning",
-          "independent": true,
-          "title": "AWS Greenlight proves what your AI agents can’t do",
-          "summary": "AWS on Tuesday launched AWS Greenlight, a new service that uses automated reasoning to prove what AI agents can and The post AWS Greenlight proves what your AI agents can’t do appeared first on The New Stack .",
-          "published_at": "2026-12-01T16:30:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "3f50de30d0759a64",
-      "title": "AWS is rebuilding its analytics stack for AI agents. DuckDB is at the center of it.",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "the-new-stack-ai",
-          "name": "The New Stack",
-          "url": "https://thenewstack.io/aws-duckdb-athena-redshift-emr",
-          "target_url": "https://thenewstack.io/aws-duckdb-athena-redshift-emr",
-          "independent": true,
-          "title": "AWS is rebuilding its analytics stack for AI agents. DuckDB is at the center of it.",
-          "summary": "Amazon’s cloud computing subsidiary has announced a major overhaul of its analytics portfolio, betting that the rise of AI agents The post AWS is rebuilding its analytics stack for AI agents. DuckDB is at the center of it. appeared first on The New Stack .",
-          "published_at": "2026-12-01T16:30:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "1ca4aaa06cab9d16",
-      "title": "Runpod can now manage the GPUs you already own",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "the-new-stack-ai",
-          "name": "The New Stack",
-          "url": "https://thenewstack.io/runpod-hybrid-cloud-gpus",
-          "target_url": "https://thenewstack.io/runpod-hybrid-cloud-gpus",
-          "independent": true,
-          "title": "Runpod can now manage the GPUs you already own",
-          "summary": "Runpod on Tuesday launched Runpod Hybrid Cloud, which brings the GPUs a company already owns or rents under Runpod’s orchestration The post Runpod can now manage the GPUs you already own appeared first on The New Stack .",
-          "published_at": "2026-12-01T14:00:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "e5c1472e32dff894",
-      "title": "Amazon, the open-weight AI lab",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "the-rundown-ai",
-          "name": "The Rundown AI",
-          "url": "https://www.therundown.ai/articles/amazon-the-open-weight-ai-lab",
-          "target_url": "https://www.therundown.ai/articles/amazon-the-open-weight-ai-lab",
-          "independent": true,
-          "title": "Amazon, the open-weight AI lab",
-          "summary": "PLUS: Get feedback on difficult emails with AI",
-          "published_at": "2026-12-02T10:00:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "4b15c1b3d026c476",
-      "title": "SpaceX and Tesla near $4T merger",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "the-rundown-ai",
-          "name": "The Rundown AI",
-          "url": "https://www.therundown.ai/articles/spacex-and-tesla-near-4t-merger",
-          "target_url": "https://www.therundown.ai/articles/spacex-and-tesla-near-4t-merger",
-          "independent": true,
-          "title": "SpaceX and Tesla near $4T merger",
-          "summary": "PLUS: Smart contact lenses may be your next wearable",
-          "published_at": "2026-12-01T15:30:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "200be8ef458f3673",
-      "title": "The AI slowdown, round 2",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "the-rundown-ai",
-          "name": "The Rundown AI",
-          "url": "https://www.therundown.ai/articles/the-ai-slowdown-round-2",
-          "target_url": "https://www.therundown.ai/articles/the-ai-slowdown-round-2",
-          "independent": true,
-          "title": "The AI slowdown, round 2",
-          "summary": "PLUS: Talk to your AI with ChatGPT’s updated voices",
-          "published_at": "2026-12-01T11:00:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "b2c844cd22f2e2b6",
-      "title": "DigitalOcean MicroVMs Simplify Agentic Workflows with Isolated, Resumable Virtual Machines",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "infoq-ai",
-          "name": "InfoQ",
-          "url": "https://www.infoq.com/news/2026/12/digitalocean-microvms",
-          "target_url": "https://www.infoq.com/news/2026/12/digitalocean-microvms",
-          "independent": true,
-          "title": "DigitalOcean MicroVMs Simplify Agentic Workflows with Isolated, Resumable Virtual Machines",
-          "summary": "DigitalOcean MicroVMs, now generally available, provide fast, isolated, on-demand virtual machines designed for AI agents, coding platforms, and other workloads requiring secure compute environments that can be paused and resumed without incurring idle compute charges. By Sergio De Simone",
-          "published_at": "2026-12-03T13:00:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "4c9de4ea2c420015",
-      "title": "Looks Good to Me: Why Judging AI Output Takes Knowledge of Your Own",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "infoq-ai",
-          "name": "InfoQ",
-          "url": "https://www.infoq.com/news/2026/12/judging-ai-output",
-          "target_url": "https://www.infoq.com/news/2026/12/judging-ai-output",
-          "independent": true,
-          "title": "Looks Good to Me: Why Judging AI Output Takes Knowledge of Your Own",
-          "summary": "Critical thinking about AI output depends on strong long-term memory links; offloading something to generative AI builds no links. Grokking, where an AI neural network trained well past memorization compresses data into a simple pattern that can analyze data not seen before, may mirror how the hippocampus distills knowledge for the basal ganglia’s intuition. By Ben Linders",
-          "published_at": "2026-12-03T11:38:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "d822b1495dba5091",
-      "title": "Article: Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "infoq-ai",
-          "name": "InfoQ",
-          "url": "https://www.infoq.com/articles/scoring-ai-test-automation",
-          "target_url": "https://www.infoq.com/articles/scoring-ai-test-automation",
-          "independent": true,
-          "title": "Article: Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent",
-          "summary": "PRISM scores AI test automation across three dimensions - reliability (timing), perception (engaging the right control) and intent (verdict matching outcome) - not a single pass rate. In Q4 2026, all six AI systems met or beat Playwright on reliability, but none achieved perfect perception, and intent was weakest for every tool. False Heals need separate reporting. By Amanul Chowdhury",
-          "published_at": "2026-12-03T09:00:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "acc997a385ecb6d0",
-      "title": "AWS Context Goes Generally Available With Free Shared Graphs for Business Agents",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "infoq-ai",
-          "name": "InfoQ",
-          "url": "https://www.infoq.com/news/2026/12/aws-context-ga",
-          "target_url": "https://www.infoq.com/news/2026/12/aws-context-ga",
-          "independent": true,
-          "title": "AWS Context Goes Generally Available With Free Shared Graphs for Business Agents",
-          "summary": "AWS has made AWS Context generally available, a service that builds a shared context graph of how an organization’s data, terms, and rules relate so agents can query that map instead of relying only on hand-written prompts and skills. According to AWS, creating and storing those graphs for eligible first-party database and analytics services carries no additional charge. By Robert Krzaczyński",
-          "published_at": "2026-12-02T18:14:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "87fab162c3002d1d",
-      "title": "Presentation: Refreshing Stale Code Intelligence",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "infoq-ai",
-          "name": "InfoQ",
-          "url": "https://www.infoq.com/presentations/ai-coding-agents-repo-rules",
-          "target_url": "https://www.infoq.com/presentations/ai-coding-agents-repo-rules",
-          "independent": true,
-          "title": "Presentation: Refreshing Stale Code Intelligence",
-          "summary": "Jeff Smith discusses the \"intelligence gap\" in agentic code generation, explaining why RAG cannot retrieve undocumented tribal knowledge. He shares concrete data on PR review fatigue, repo fingerprinting, and practical workflows for engineering leaders to extract architectural constraints, prioritize finite context budgets, and enforce durable codebase rules across the SDLC. By Jeff Smith",
-          "published_at": "2026-12-02T11:00:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "a252a4b6ae1f67c3",
-      "title": "Cloudflare Open-Sources Its Kitesurf Browser Engine for AI Agents",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "infoq-ai",
-          "name": "InfoQ",
-          "url": "https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source",
-          "target_url": "https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source",
-          "independent": true,
-          "title": "Cloudflare Open-Sources Its Kitesurf Browser Engine for AI Agents",
-          "summary": "Cloudflare has published Kitesurf, its Rust-and-WebAssembly browser engine for AI agents, on GitHub under Apache 2.0, three months after promising to. The engine speaks the Chrome DevTools Protocol, runs locally with Wrangler, and deploys to a Workers Paid plan with no authentication of its own. Agent builders on Reddit ask whether a bot-blocking company's browser will get past bot detection. By Steef-Jan Wiggers",
-          "published_at": "2026-12-02T09:25:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "849f9f3c0189cff4",
-      "title": "AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "infoq-ai",
-          "name": "InfoQ",
-          "url": "https://www.infoq.com/news/2026/12/aws-strands-rust-preview",
-          "target_url": "https://www.infoq.com/news/2026/12/aws-strands-rust-preview",
-          "independent": true,
-          "title": "AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work",
-          "summary": "AWS’s Strands team has open-sourced Strands Factory, a reference architecture for a software factory built on the Strands Harness and Harness SDK. Arron Bailiss and Murat Kaan Meral describe it as an autonomous agent system for day-to-day engineering work such as triaging issues, reproducing bugs, writing fixes, reviewing pull requests and scheduled codebase hygiene. By Robert Krzaczyński",
-          "published_at": "2026-12-01T19:50:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "0172c73eaa8d7f77",
-      "title": "Presentation: AI First, Quality Always: Agentic SDLC Adoption Case Study",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "infoq-ai",
-          "name": "InfoQ",
-          "url": "https://www.infoq.com/presentations/red-hat-agentic-ai-sdlc",
-          "target_url": "https://www.infoq.com/presentations/red-hat-agentic-ai-sdlc",
-          "independent": true,
-          "title": "Presentation: AI First, Quality Always: Agentic SDLC Adoption Case Study",
-          "summary": "Catherine Weeks discusses Red Hat's framework for scaling agentic AI across the SDLC. She shares how engineering teams balance copilots and autonomous AI factories across organizational, team, and individual layers - automating painful bottlenecks like oversized RFEs while using custom eval harnesses, sandboxing, and human-in/on-the-loop controls to ensure speed never compromises software quality. By Catherine Weeks",
-          "published_at": "2026-12-01T11:00:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
-    },
-    {
-      "id": "4a9cbcbe63a8d92c",
-      "title": "Hugging Face Introduces Harness Adapters to Specialize Open Models for Agent Runtimes",
-      "first_seen": "2026-12-04T06:56:00+09:00",
-      "sources": [
-        {
-          "source_id": "infoq-ai",
-          "name": "InfoQ",
-          "url": "https://www.infoq.com/news/2026/12/huggingface-harness-adapters",
-          "target_url": "https://www.infoq.com/news/2026/12/huggingface-harness-adapters",
-          "independent": true,
-          "title": "Hugging Face Introduces Harness Adapters to Specialize Open Models for Agent Runtimes",
-          "summary": "Hugging Face has released a reproducible recipe and open LoRA adapters that train a frozen base model, with reinforcement learning, inside the coding agent it will actually run in. By Daniel Dominguez",
-          "published_at": "2026-12-01T10:08:00+00:00",
-          "date_precision": "time"
-        }
-      ],
-      "independent_source_count": 1,
-      "status": "held",
-      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
     },
     {
       "id": "b28cb7c0e2835e78",
@@ -2207,13 +525,990 @@
       "independent_source_count": 0,
       "status": "candidate",
       "reason": "커뮤니티·소셜 신호만 있음"
+    },
+    {
+      "id": "7c11897798627d2d",
+      "title": "Win-dev-doctor – Fast CLI and zero-dep MCP doctor for Windows dev environments",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "hacker-news",
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50782325",
+          "target_url": "https://github.com/reillywalter/win-dev-doctor",
+          "independent": false,
+          "title": "Win-dev-doctor – Fast CLI and zero-dep MCP doctor for Windows dev environments",
+          "summary": "",
+          "published_at": "2026-12-06T09:17:10+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 0,
+      "status": "candidate",
+      "reason": "커뮤니티·소셜 신호만 있음"
+    },
+    {
+      "id": "836bc0ac8adc8162",
+      "title": "Zero Trust Authorization for AI Agents (Apache Casbin Whitepaper)",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "hacker-news",
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50782292",
+          "target_url": "https://casbin.apache.org/docs/ai-agent-authorization-whitepaper",
+          "independent": false,
+          "title": "Zero Trust Authorization for AI Agents (Apache Casbin Whitepaper)",
+          "summary": "",
+          "published_at": "2026-12-06T09:10:32+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 0,
+      "status": "candidate",
+      "reason": "커뮤니티·소셜 신호만 있음"
+    },
+    {
+      "id": "faee15737c43497c",
+      "title": "Hermitbox: Sandboxes for your agents, on your machines",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "hacker-news",
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50781871",
+          "target_url": "https://hermitbox.dev/",
+          "independent": false,
+          "title": "Hermitbox: Sandboxes for your agents, on your machines",
+          "summary": "",
+          "published_at": "2026-12-06T07:49:47+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 0,
+      "status": "candidate",
+      "reason": "커뮤니티·소셜 신호만 있음"
+    },
+    {
+      "id": "84cd59a40509b9ac",
+      "title": "Balltoss – Comma.ai Challenge",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "hacker-news",
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50781832",
+          "target_url": "https://blog.comma.ai/balltoss",
+          "independent": false,
+          "title": "Balltoss – Comma.ai Challenge",
+          "summary": "",
+          "published_at": "2026-12-06T07:42:03+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 0,
+      "status": "candidate",
+      "reason": "커뮤니티·소셜 신호만 있음"
+    },
+    {
+      "id": "c0b06452597af786",
+      "title": "Bio-Drones? Russian Startup Wants to Control Pigeons with Neural Interfaces",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "hacker-news",
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50781712",
+          "target_url": "https://www.pcmag.com/news/bio-drones-russian-startup-wants-to-control-pigeons-with-neural-interfaces",
+          "independent": false,
+          "title": "Bio-Drones? Russian Startup Wants to Control Pigeons with Neural Interfaces",
+          "summary": "",
+          "published_at": "2026-12-06T07:15:26+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 0,
+      "status": "candidate",
+      "reason": "커뮤니티·소셜 신호만 있음"
+    },
+    {
+      "id": "cd031d8c8d66a62d",
+      "title": "Upto 5x verified outcomes vs. plain Claude Code – SWE Benchmark Verified",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "hacker-news",
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50781708",
+          "target_url": "https://ekamyth.ai/docs/get-started",
+          "independent": false,
+          "title": "Upto 5x verified outcomes vs. plain Claude Code – SWE Benchmark Verified",
+          "summary": "",
+          "published_at": "2026-12-06T07:14:13+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 0,
+      "status": "candidate",
+      "reason": "커뮤니티·소셜 신호만 있음"
+    },
+    {
+      "id": "4d233fcb8e8623e4",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "huggingface-blog",
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "target_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "independent": false,
+          "title": "Ash: a leading Physical AI model built for the edge",
+          "summary": "",
+          "published_at": "2026-12-04T15:30:06+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 0,
+      "status": "candidate",
+      "reason": "커뮤니티·소셜 신호만 있음"
+    },
+    {
+      "id": "5eca8860eaebf67e",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "huggingface-blog",
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/qwen4",
+          "target_url": "https://huggingface.co/blog/qwen4",
+          "independent": false,
+          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "summary": "",
+          "published_at": "2026-12-04T00:00:00+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 0,
+      "status": "candidate",
+      "reason": "커뮤니티·소셜 신호만 있음"
+    },
+    {
+      "id": "c6e82fbcc6d7c04d",
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "wired-ai",
+          "name": "WIRED",
+          "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
+          "target_url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
+          "independent": true,
+          "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+          "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+          "published_at": "2026-12-05T13:00:00+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 1,
+      "status": "held",
+      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
+    },
+    {
+      "id": "1e2c07dd0796bdcf",
+      "title": "AI Kids Toys Are Close to Extinction This Christmas",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "wired-ai",
+          "name": "WIRED",
+          "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas",
+          "target_url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas",
+          "independent": true,
+          "title": "AI Kids Toys Are Close to Extinction This Christmas",
+          "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
+          "published_at": "2026-12-04T11:00:00+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 1,
+      "status": "held",
+      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
+    },
+    {
+      "id": "61c49a4e67ae5044",
+      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "wired-ai",
+          "name": "WIRED",
+          "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it",
+          "target_url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it",
+          "independent": true,
+          "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+          "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
+          "published_at": "2026-12-04T10:30:00+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 1,
+      "status": "held",
+      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
+    },
+    {
+      "id": "26cca545298ab12a",
+      "title": "Jensen Huang’s Story Keeps Changing",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "wired-ai",
+          "name": "WIRED",
+          "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing",
+          "target_url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing",
+          "independent": true,
+          "title": "Jensen Huang’s Story Keeps Changing",
+          "summary": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
+          "published_at": "2026-12-03T22:13:08+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 1,
+      "status": "held",
+      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
+    },
+    {
+      "id": "ea1ea82aff364a7e",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "the-verge-ai",
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+          "target_url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+          "independent": true,
+          "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+          "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
+          "published_at": "2026-12-05T22:46:47+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 1,
+      "status": "held",
+      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
+    },
+    {
+      "id": "5eba77a44ffc04eb",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "the-verge-ai",
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "target_url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "independent": true,
+          "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+          "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+          "published_at": "2026-12-05T19:49:32+00:00",
+          "date_precision": "time"
+        },
+        {
+          "source_id": "techcrunch-ai",
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+          "target_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+          "independent": true,
+          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+          "published_at": "2026-12-05T20:22:40+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 2,
+      "status": "held",
+      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
+    },
+    {
+      "id": "9f4c5b3a363371b3",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "the-verge-ai",
+          "name": "The Verge",
+          "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+          "target_url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+          "independent": true,
+          "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+          "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+          "published_at": "2026-12-05T15:00:00+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 1,
+      "status": "held",
+      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
+    },
+    {
+      "id": "215836d68b712716",
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "the-verge-ai",
+          "name": "The Verge",
+          "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+          "target_url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+          "independent": true,
+          "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+          "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
+          "published_at": "2026-12-04T18:45:03+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 1,
+      "status": "held",
+      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
+    },
+    {
+      "id": "c2b076fcd4c63414",
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "the-verge-ai",
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+          "target_url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+          "independent": true,
+          "title": "DoorDash systems were hacked using ‘automated AI tools’",
+          "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
+          "published_at": "2026-12-04T13:57:34+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 1,
+      "status": "held",
+      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
+    },
+    {
+      "id": "48f4bde22a126992",
+      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "the-verge-ai",
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+          "target_url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+          "independent": true,
+          "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+          "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",
+          "published_at": "2026-12-04T12:00:00+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 1,
+      "status": "held",
+      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
+    },
+    {
+      "id": "1d455940003fd120",
+      "title": "Silicon Valley, is this your king?",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "the-verge-ai",
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+          "target_url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+          "independent": true,
+          "title": "Silicon Valley, is this your king?",
+          "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
+          "published_at": "2026-12-03T23:15:00+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 1,
+      "status": "held",
+      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
+    },
+    {
+      "id": "ab09283efa5ed0ce",
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "the-verge-ai",
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+          "target_url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+          "independent": true,
+          "title": "Rumors of the encryption AI apocalypse keep coming",
+          "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors […]",
+          "published_at": "2026-12-03T22:59:14+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 1,
+      "status": "held",
+      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
+    },
+    {
+      "id": "a1f1ba25014fd4f5",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "techcrunch-ai",
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+          "target_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+          "independent": true,
+          "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+          "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+          "published_at": "2026-12-05T18:51:03+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 1,
+      "status": "held",
+      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
+    },
+    {
+      "id": "6006ed602d69be6e",
+      "title": "Jensen Huang does not recall",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "techcrunch-ai",
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
+          "target_url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
+          "independent": true,
+          "title": "Jensen Huang does not recall",
+          "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+          "published_at": "2026-12-05T16:45:11+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 1,
+      "status": "held",
+      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
+    },
+    {
+      "id": "db164f27165d3f6f",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "techcrunch-ai",
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+          "target_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+          "independent": true,
+          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+          "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+          "published_at": "2026-12-05T01:29:08+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 1,
+      "status": "held",
+      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
+    },
+    {
+      "id": "d60c96e50bc49186",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "techcrunch-ai",
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
+          "target_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
+          "independent": true,
+          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+          "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+          "published_at": "2026-12-05T00:14:47+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 1,
+      "status": "held",
+      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
+    },
+    {
+      "id": "8f8f6c91d5e9bb95",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "techcrunch-ai",
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
+          "target_url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
+          "independent": true,
+          "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+          "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+          "published_at": "2026-12-04T22:07:35+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 1,
+      "status": "held",
+      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
+    },
+    {
+      "id": "650adfef360907d5",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "techcrunch-ai",
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
+          "target_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
+          "independent": true,
+          "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+          "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+          "published_at": "2026-12-04T21:02:42+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 1,
+      "status": "held",
+      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
+    },
+    {
+      "id": "0924b22abc76a465",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "techcrunch-ai",
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger",
+          "target_url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger",
+          "independent": true,
+          "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+          "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+          "published_at": "2026-12-04T18:52:15+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 1,
+      "status": "held",
+      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
+    },
+    {
+      "id": "01048bd8d003bebf",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "techcrunch-ai",
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
+          "target_url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
+          "independent": true,
+          "title": "The biggest obstacle to runaway AI is paying for compute",
+          "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+          "published_at": "2026-12-04T13:00:00+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 1,
+      "status": "held",
+      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
+    },
+    {
+      "id": "cc2b04bff32fdace",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "techcrunch-ai",
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate",
+          "target_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate",
+          "independent": true,
+          "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+          "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+          "published_at": "2026-12-04T00:35:52+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 1,
+      "status": "held",
+      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
+    },
+    {
+      "id": "7d90f4cce3eee6f5",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "techcrunch-ai",
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says",
+          "target_url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says",
+          "independent": true,
+          "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+          "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+          "published_at": "2026-12-04T00:14:12+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 1,
+      "status": "held",
+      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
+    },
+    {
+      "id": "adf2b8351cf17f13",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "techcrunch-ai",
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom",
+          "target_url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom",
+          "independent": true,
+          "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+          "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+          "published_at": "2026-12-03T22:22:38+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 1,
+      "status": "held",
+      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
+    },
+    {
+      "id": "a5831ffcc4141e67",
+      "title": "Google Pillowfort",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "product-hunt",
+          "name": "Product Hunt",
+          "url": "https://www.producthunt.com/products/google",
+          "target_url": "https://www.producthunt.com/products/google",
+          "independent": false,
+          "title": "Google Pillowfort",
+          "summary": "Google's AI canvas to sketch, build and edit playable games Discussion | Link",
+          "published_at": "2026-12-04T04:53:13+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 0,
+      "status": "candidate",
+      "reason": "커뮤니티·소셜 신호만 있음"
+    },
+    {
+      "id": "af89b4945ccc11b0",
+      "title": "PandaProbe",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "product-hunt",
+          "name": "Product Hunt",
+          "url": "https://www.producthunt.com/products/pandaprobe",
+          "target_url": "https://www.producthunt.com/products/pandaprobe",
+          "independent": false,
+          "title": "PandaProbe",
+          "summary": "Help your agents make fewer mistakes. Discussion | Link",
+          "published_at": "2026-12-04T09:02:33+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 0,
+      "status": "candidate",
+      "reason": "커뮤니티·소셜 신호만 있음"
+    },
+    {
+      "id": "c17151564fed7b3e",
+      "title": "Ghostty’s creator built a terminal that keeps AI coding agents running after you disconnect",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "the-new-stack-ai",
+          "name": "The New Stack",
+          "url": "https://thenewstack.io/rex-terminal-coding-agents",
+          "target_url": "https://thenewstack.io/rex-terminal-coding-agents",
+          "independent": true,
+          "title": "Ghostty’s creator built a terminal that keeps AI coding agents running after you disconnect",
+          "summary": "Superlogical, whose founders include HashiCorp co-founder and Ghostty creator Mitchell Hashimoto, opened Rex to the public on Thursday after two The post Ghostty’s creator built a terminal that keeps AI coding agents running after you disconnect appeared first on The New Stack .",
+          "published_at": "2026-12-04T20:28:55+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 1,
+      "status": "held",
+      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
+    },
+    {
+      "id": "e84a027f38e8ff68",
+      "title": "Alibaba’s open-weight Qwen4 model is the smartest in its size class, but burns way more tokens",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "the-new-stack-ai",
+          "name": "The New Stack",
+          "url": "https://thenewstack.io/alibaba-qwen4-open-weights",
+          "target_url": "https://thenewstack.io/alibaba-qwen4-open-weights",
+          "independent": true,
+          "title": "Alibaba’s open-weight Qwen4 model is the smartest in its size class, but burns way more tokens",
+          "summary": "As promised, Alibaba has launched the first open-weight model in its Qwen4 family, with a focus on enabling AI agents The post Alibaba’s open-weight Qwen4 model is the smartest in its size class, but burns way more tokens appeared first on The New Stack .",
+          "published_at": "2026-12-04T14:01:44+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 1,
+      "status": "held",
+      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
+    },
+    {
+      "id": "af5809d6240c7fb9",
+      "title": "AWS open-sources Strands Stash so Claude Code and Codex can pull context from a single folder",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "the-new-stack-ai",
+          "name": "The New Stack",
+          "url": "https://thenewstack.io/aws-strands-stash-context",
+          "target_url": "https://thenewstack.io/aws-strands-stash-context",
+          "independent": true,
+          "title": "AWS open-sources Strands Stash so Claude Code and Codex can pull context from a single folder",
+          "summary": "An AI agent might need just a handful of lines from a document or database to complete a task, yet The post AWS open-sources Strands Stash so Claude Code and Codex can pull context from a single folder appeared first on The New Stack .",
+          "published_at": "2026-12-04T10:49:08+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 1,
+      "status": "held",
+      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
+    },
+    {
+      "id": "ec135a57961b1b0a",
+      "title": "Banks have a dirty little data-sharing secret",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "the-rundown-ai",
+          "name": "The Rundown AI",
+          "url": "https://www.therundown.ai/articles/banks-have-a-dirty-little-data-sharing-secret",
+          "target_url": "https://www.therundown.ai/articles/banks-have-a-dirty-little-data-sharing-secret",
+          "independent": true,
+          "title": "Banks have a dirty little data-sharing secret",
+          "summary": "PLUS: Meta to launch an IRL app",
+          "published_at": "2026-12-04T15:30:00+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 1,
+      "status": "held",
+      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
+    },
+    {
+      "id": "237b7b31683f5120",
+      "title": "AI discoveries trigger Big Tech’s encryption alarm",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "the-rundown-ai",
+          "name": "The Rundown AI",
+          "url": "https://www.therundown.ai/articles/ai-discoveries-trigger-big-tech-encryption-alarm",
+          "target_url": "https://www.therundown.ai/articles/ai-discoveries-trigger-big-tech-encryption-alarm",
+          "independent": true,
+          "title": "AI discoveries trigger Big Tech’s encryption alarm",
+          "summary": "PLUS: Turn survey comments into a chart with AI",
+          "published_at": "2026-12-04T10:00:00+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 1,
+      "status": "held",
+      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
+    },
+    {
+      "id": "874be4a2c803487d",
+      "title": "CircleCI Expands Smarter Testing to Reduce CI/CD Costs and Accelerate AI-Driven Development",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "infoq-ai",
+          "name": "InfoQ",
+          "url": "https://www.infoq.com/news/2026/12/circleci-ai-testing",
+          "target_url": "https://www.infoq.com/news/2026/12/circleci-ai-testing",
+          "independent": true,
+          "title": "CircleCI Expands Smarter Testing to Reduce CI/CD Costs and Accelerate AI-Driven Development",
+          "summary": "CircleCI is expanding its Smarter Testing capabilities to help engineering teams reduce CI/CD pipeline times and compute costs as AI coding agents increase the volume of code being produced. By Craig Risi",
+          "published_at": "2026-12-04T12:00:00+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 1,
+      "status": "held",
+      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
+    },
+    {
+      "id": "3d099fb60802e5d0",
+      "title": "AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "infoq-ai",
+          "name": "InfoQ",
+          "url": "https://www.infoq.com/news/2026/12/aws-greenlight-agents",
+          "target_url": "https://www.infoq.com/news/2026/12/aws-greenlight-agents",
+          "independent": true,
+          "title": "AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents",
+          "summary": "AWS has put Greenlight into preview, a service that drafts agent rules from documents and traces, checks them with automated reasoning, and enforces approved policies outside the agent. By Daniel Dominguez",
+          "published_at": "2026-12-04T10:33:00+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 1,
+      "status": "held",
+      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
+    },
+    {
+      "id": "516d8a1d247173c2",
+      "title": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "infoq-ai",
+          "name": "InfoQ",
+          "url": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga",
+          "target_url": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga",
+          "independent": true,
+          "title": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ",
+          "summary": "Microsoft has made Azure HorizonDB, its PostgreSQL-compatible database with disaggregated compute and storage, generally available in 13 regions, a year after its Ignite 2025 preview. The release adds in-database AI functions and hybrid search, while a serverless Fabric HorizonDB enters preview and several operational features remain missing. By Steef-Jan Wiggers",
+          "published_at": "2026-12-04T08:13:00+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 1,
+      "status": "held",
+      "reason": "자동 게시 보류: Retry-After 대기시간 초과 (86400.0초)"
+    },
+    {
+      "id": "5fc09c2f5cb6d24d",
+      "title": "Create AI-assisted presentation narration from a slide-by-slide script",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "medium-ai",
+          "name": "Medium",
+          "url": "https://medium.com/@simrery/create-ai-assisted-presentation-narration-from-a-slide-by-slide-script-497aa39c8999",
+          "target_url": "https://medium.com/@simrery/create-ai-assisted-presentation-narration-from-a-slide-by-slide-script-497aa39c8999",
+          "independent": false,
+          "title": "Create AI-assisted presentation narration from a slide-by-slide script",
+          "summary": "Create AI-assisted presentation narration by turning the deck into a slide-by-slide speaking brief, drafting against that brief, and then… Continue reading on Medium »",
+          "published_at": "2026-12-06T09:23:04+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 0,
+      "status": "candidate",
+      "reason": "커뮤니티·소셜 신호만 있음"
+    },
+    {
+      "id": "064b382c81001814",
+      "title": "Create presentation narration from a minimal brief and a measurable output",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "medium-ai",
+          "name": "Medium",
+          "url": "https://medium.com/@simrery/create-presentation-narration-from-a-minimal-brief-and-a-measurable-output-0753fb8e2401",
+          "target_url": "https://medium.com/@simrery/create-presentation-narration-from-a-minimal-brief-and-a-measurable-output-0753fb8e2401",
+          "independent": false,
+          "title": "Create presentation narration from a minimal brief and a measurable output",
+          "summary": "Create presentation narration by defining the audience, slide purpose, and desired response, then generate a timed script and revise it… Continue reading on Medium »",
+          "published_at": "2026-12-06T09:22:35+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 0,
+      "status": "candidate",
+      "reason": "커뮤니티·소셜 신호만 있음"
+    },
+    {
+      "id": "035ea28e7eb33036",
+      "title": "Your Developers Are 3x Faster. Why Isn’t Your R&D Organization?",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "medium-ai",
+          "name": "Medium",
+          "url": "https://shanmugamchinnappa.medium.com/your-developers-are-3x-faster-why-isnt-your-r-d-organization-bc65b35bca97",
+          "target_url": "https://shanmugamchinnappa.medium.com/your-developers-are-3x-faster-why-isnt-your-r-d-organization-bc65b35bca97",
+          "independent": false,
+          "title": "Your Developers Are 3x Faster. Why Isn’t Your R&D Organization?",
+          "summary": "A practitioner’s blueprint for rewiring team topology, governance, and code ownership in AI-native R&D Continue reading on Medium »",
+          "published_at": "2026-12-06T09:21:59+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 0,
+      "status": "candidate",
+      "reason": "커뮤니티·소셜 신호만 있음"
+    },
+    {
+      "id": "428112a44902b5ea",
+      "title": "Character AI NSFW Alternatives 2026: 18+ Plans & Privacy",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "medium-ai",
+          "name": "Medium",
+          "url": "https://medium.com/@contaoleuhai/character-ai-nsfw-alternatives-2026-18-plans-privacy-8cbcfe82dbd1",
+          "target_url": "https://medium.com/@contaoleuhai/character-ai-nsfw-alternatives-2026-18-plans-privacy-8cbcfe82dbd1",
+          "independent": false,
+          "title": "Character AI NSFW Alternatives 2026: 18+ Plans & Privacy",
+          "summary": "Continue reading on Medium »",
+          "published_at": "2026-12-06T09:21:28+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 0,
+      "status": "candidate",
+      "reason": "커뮤니티·소셜 신호만 있음"
+    },
+    {
+      "id": "fddffbe6f483922a",
+      "title": "Don’t Sound Stupid About Lean",
+      "first_seen": "2026-12-06T18:34:05+09:00",
+      "sources": [
+        {
+          "source_id": "medium-ai",
+          "name": "Medium",
+          "url": "https://medium.com/@arturormk/dont-sound-stupid-about-lean-28bcd9c3edcf",
+          "target_url": "https://medium.com/@arturormk/dont-sound-stupid-about-lean-28bcd9c3edcf",
+          "independent": false,
+          "title": "Don’t Sound Stupid About Lean",
+          "summary": "A guide to mathematical proof assistants for people whose stupidity has become unusually sophisticated Continue reading on Medium »",
+          "published_at": "2026-12-06T09:20:59+00:00",
+          "date_precision": "time"
+        }
+      ],
+      "independent_source_count": 0,
+      "status": "candidate",
+      "reason": "커뮤니티·소셜 신호만 있음"
     }
   ],
   "auto_published_count": 0,
   "official_run": {
-    "collected_at": "2026-12-04T06:53:03.192253+09:00",
-    "window_start": "2026-10-05T06:53:03.192253+09:00",
-    "window_end": "2026-12-04T06:53:03.192253+09:00",
+    "collected_at": "2026-12-06T18:31:15.862942+09:00",
+    "window_start": "2026-10-07T18:31:15.862942+09:00",
+    "window_end": "2026-12-06T18:31:15.862942+09:00",
     "candidate_count": 0,
     "published_count": 0,
     "held_item_count": 0,
@@ -2227,14 +1522,14 @@
     "shortfall": 10
   },
   "hourly_run": {
-    "collected_at": "2026-12-04T06:56:00.858581+09:00",
-    "window_start": "2026-12-01T18:56:00.858581+09:00",
-    "window_end": "2026-12-04T06:56:00.858581+09:00",
-    "candidate_count": 86,
-    "eligible_count": 61,
+    "collected_at": "2026-12-06T18:34:05.444181+09:00",
+    "window_start": "2026-12-04T06:34:05.444181+09:00",
+    "window_end": "2026-12-06T18:34:05.444181+09:00",
+    "candidate_count": 54,
+    "eligible_count": 31,
     "published_count": 0,
-    "waiting_count": 25,
-    "held_count": 61,
+    "waiting_count": 23,
+    "held_count": 31,
     "duplicate_count": 0,
     "held_item_count": 0,
     "failed_source_count": 1,
