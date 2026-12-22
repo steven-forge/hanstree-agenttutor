@@ -84,6 +84,40 @@
           ]
         },
         {
+          "id": "claude-opus-5-6",
+          "name": "Claude Opus 5.6",
+          "effort_note": "지원 수준과 사용 조건은 공식 문서를 확인하세요.",
+          "release_source": "https://platform.claude.com/docs/en/models/opus-5-6/overview.md",
+          "minimum_access": "앱 요금제 미확인 · API 이용 조건은 공식 문서 확인",
+          "access_source": "https://platform.claude.com/docs/en/models/opus-5-6/overview.md",
+          "input_cost": 4.0,
+          "output_cost": 20.0,
+          "cache_read_cost": 0.2,
+          "context_window": "1M",
+          "max_output": "128K",
+          "input_modalities": "공식 미확인",
+          "key_feature": "공식 미확인",
+          "sources": [
+            {
+              "name": "claude-opus-5-6 공식 문서",
+              "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview.md"
+            }
+          ],
+          "price_note": "공식 미확인",
+          "effort_levels": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "effort_source": [
+            {
+              "name": "Claude effort 파라미터 문서",
+              "url": "https://platform.claude.com/docs/en/build-with-claude/effort.md"
+            }
+          ],
+          "released_at": "2026-12-21"
+        },
+        {
           "id": "claude-opus-5-5",
           "name": "Claude Opus 5.5",
           "effort_levels": [
@@ -115,6 +149,40 @@
               "url": "https://platform.claude.com/docs/en/build-with-claude/effort.md"
             }
           ]
+        },
+        {
+          "id": "claude-sonnet-5-6",
+          "name": "Claude Sonnet 5.6",
+          "effort_note": "지원 수준과 사용 조건은 공식 문서를 확인하세요.",
+          "release_source": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview.md",
+          "minimum_access": "앱 요금제 미확인 · API 이용 조건은 공식 문서 확인",
+          "access_source": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview.md",
+          "input_cost": 2.0,
+          "output_cost": 10.0,
+          "cache_read_cost": 0.1,
+          "context_window": "1M",
+          "max_output": "128K",
+          "input_modalities": "공식 미확인",
+          "key_feature": "공식 미확인",
+          "sources": [
+            {
+              "name": "claude-sonnet-5-6 공식 문서",
+              "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview.md"
+            }
+          ],
+          "price_note": "공식 미확인",
+          "effort_levels": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "effort_source": [
+            {
+              "name": "Claude effort 파라미터 문서",
+              "url": "https://platform.claude.com/docs/en/build-with-claude/effort.md"
+            }
+          ],
+          "released_at": "2026-12-21"
         },
         {
           "id": "claude-sonnet-5-5",
@@ -1781,7 +1849,7 @@
   "auto_update": {
     "providers": {
       "claude": {
-        "checked_at": "2026-12-21T09:41:13+09:00",
+        "checked_at": "2026-12-22T11:50:46+09:00",
         "status": "success",
         "discovered_ids": [
           "claude-fable-5",
@@ -1795,14 +1863,16 @@
           "claude-opus-4-8",
           "claude-opus-5",
           "claude-opus-5-5",
+          "claude-opus-5-6",
           "claude-sonnet-4-5",
           "claude-sonnet-4-6",
           "claude-sonnet-5",
-          "claude-sonnet-5-5"
+          "claude-sonnet-5-5",
+          "claude-sonnet-5-6"
         ]
       },
       "codex": {
-        "checked_at": "2026-12-21T09:41:13+09:00",
+        "checked_at": "2026-12-22T11:50:46+09:00",
         "status": "success",
         "discovered_ids": [
           "gpt-3.5-turbo",
@@ -1843,7 +1913,7 @@
         ]
       },
       "grok": {
-        "checked_at": "2026-12-21T09:41:13+09:00",
+        "checked_at": "2026-12-22T11:50:46+09:00",
         "status": "failure",
         "discovered_ids": [
           "grok-4.3",
@@ -1854,7 +1924,7 @@
         "error": "목록 조회 실패 또는 빈 카탈로그"
       },
       "gemini": {
-        "checked_at": "2026-12-21T09:41:13+09:00",
+        "checked_at": "2026-12-22T11:50:46+09:00",
         "status": "failure",
         "discovered_ids": [
           "gemini-2.0-flash",
@@ -1876,7 +1946,7 @@
         "error": "목록 조회 실패 또는 빈 카탈로그"
       },
       "muse": {
-        "checked_at": "2026-12-21T09:41:13+09:00",
+        "checked_at": "2026-12-22T11:50:46+09:00",
         "status": "partial",
         "discovered_ids": [
           "muse-spark-1.1",
@@ -1888,7 +1958,7 @@
         "error": "muse-spark-1.2-contributor: 카탈로그에 없음(기존 값 유지); muse-spark-1.3-contributor: 카탈로그에 없음(기존 값 유지); muse-spark-1.3: 문서에서 모델을 찾지 못함; muse-spark-1.2: 문서에서 모델을 찾지 못함; muse-spark-1.1: 문서에서 모델을 찾지 못함"
       },
       "deepseek": {
-        "checked_at": "2026-12-21T09:41:13+09:00",
+        "checked_at": "2026-12-22T11:50:46+09:00",
         "status": "success",
         "discovered_ids": [
           "deepseek-flash",
@@ -1896,7 +1966,7 @@
         ]
       },
       "qwen": {
-        "checked_at": "2026-12-21T09:41:13+09:00",
+        "checked_at": "2026-12-22T11:50:46+09:00",
         "status": "failure",
         "discovered_ids": [
           "qwen2.5-omni-7b",
@@ -1957,7 +2027,7 @@
         "error": "목록 조회 실패 또는 빈 카탈로그"
       },
       "glm": {
-        "checked_at": "2026-12-21T09:41:13+09:00",
+        "checked_at": "2026-12-22T11:50:46+09:00",
         "status": "success",
         "discovered_ids": [
           "glm-4-32b-0414-128k",
@@ -1975,7 +2045,7 @@
         ]
       }
     },
-    "last_checked_at": "2026-12-21T09:41:13+09:00",
+    "last_checked_at": "2026-12-22T11:50:46+09:00",
     "last_successful_check_at": "2026-10-09T10:23:35+09:00",
     "status": "partial"
   }
